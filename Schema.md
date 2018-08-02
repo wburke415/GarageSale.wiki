@@ -30,14 +30,6 @@ Products:
 | `quantity` | integer      |    not null, default 1 |
 | `private` | boolean      |    not null, default false |
 | `category_id` | integer      |    not null |
-
-
-Payment & Shipping Policies
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| `id`      | integer | not null, primary key, indexed |
-| `item_id`      | integer      |   not null, foreign key, indexed |
 | `payment_policy` | string      |    not null |
 | `shipping_policy` | string      |    not null |
 | `item_location` | string      |    not null |
