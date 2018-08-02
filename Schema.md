@@ -29,9 +29,7 @@ Products:
 | `taxes` | decimal      |    not null, default 0 |
 | `quantity` | integer      |    not null, default 1 |
 | `private` | boolean      |    not null, default false |
-| `category` | string      |    not null |
-| `sub_category` | string      |     |
-| `parent_category` | string      |     | |
+| `category_id` | integer      |    not null |
 
 
 Payment & Shipping Policies
@@ -95,3 +93,11 @@ Watched Items
 | `id`      | integer | not null, primary key, indexed |
 | `item_id`      | integer      |   not null, foreign key, indexed |
 | `watcher_id` | integer      |    not null, foreign key, indexed |
+
+Categories
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key, indexed |
+| `category_id`      | integer      |   not null, foreign key, indexed |
+| `parent_category_id` | integer      |    foreign key, indexed |
