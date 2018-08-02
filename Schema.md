@@ -22,7 +22,7 @@ Products:
 | `condition` | string      |    not null |
 | `condition_description` | string      |     |
 | `auction` | boolean      |    not null |
-| `duration` | integer      |    not null |
+| `duration` | string      |    not null |
 | `starting_price` | float      |    not null |
 | `bin price` | float      |     |
 | `reserve_price` | float      |     |
