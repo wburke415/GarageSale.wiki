@@ -14,7 +14,7 @@ Users:
 
 Products:
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer| not null, primary key, indexed |
 | `seller_id` | integer     |    not null, foreign key, indexed |
@@ -40,7 +40,7 @@ Products:
 
 Images
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `product_id`      | integer      |   not null, foreign key, indexed |
@@ -49,7 +49,7 @@ Images
 
 Messages
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `sender_id`      | integer      |   not null, foreign key, indexed |
@@ -60,7 +60,7 @@ Messages
 
 Feedback
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `author_id`      | integer      |   not null, foreign key, indexed |
@@ -72,7 +72,7 @@ Feedback
 
 Completed Sales
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `item_id`      | integer      |   not null, foreign key, indexed |
@@ -81,7 +81,7 @@ Completed Sales
 
 Watched Items
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `item_id`      | integer      |   not null, foreign key, indexed |
@@ -89,7 +89,7 @@ Watched Items
 
 Categories
 
-| Tables        | Are           | Cool  |
+| Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `category_id`      | integer      |   not null, foreign key, indexed |
