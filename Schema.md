@@ -64,6 +64,7 @@ Feedback
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
 | `author_id`      | integer      |   not null, foreign key, indexed |
+| `receiver_id`      | integer      |   not null, foreign key, indexed |
 | `item_id`      | integer      |   not null, foreign key, indexed |
 | `buyer` | boolean      |    not null |
 | `rating` | integer      |    not null |
