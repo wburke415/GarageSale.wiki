@@ -3,7 +3,9 @@ Users:
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
-| `username`      | integer      |   not null, ,unique, indexed |
+| `firstname`      | string      |   not null, ,unique |
+| `lastname`      | string      |   not null, ,unique |
+| `username`      | string      |   not null, ,unique, indexed |
 | `email` | string      |    not null, unique, indexed |
 | `business` | boolean      |    not null, default false |
 | `password_digest` | string      |    not null, unique |
@@ -16,25 +18,24 @@ Products:
 | ------------- |:-------------:| -----:|
 | `id`      | integer| not null, primary key, indexed |
 | `seller_id` | integer     |    not null, foreign key, indexed |
+| `category_id` | integer     |    not null, foreign key, indexed |
+| `payment_policy_id` | integer     |    not null, foreign key, indexed |
+| `shipping_policy_id` | integer     |    not null, foreign key, indexed |
+| `return_policy_id` | integer     |    not null, foreign key, indexed |
+| `location_id` | integer     |    not null, foreign key, indexed |
 | `title`      | string     |   not null |
 | `subtitle` | string      |     |
-| `sku` | string      |    not null |
-| `condition` | string      |    not null |
+| `sku` | string      |     |
+| `upc` | string      |    not null |
+| `condition` | integer      |    not null |
 | `condition_description` | string      |     |
 | `auction` | boolean      |    not null |
-| `duration` | string      |    not null |
+| `duration` | integer      |    not null |
 | `starting_price` | float      |    not null |
 | `bin price` | float      |     |
 | `reserve_price` | float      |     |
-| `taxes` | decimal      |    not null, default 0 |
 | `quantity` | integer      |    not null, default 1 |
 | `private` | boolean      |    not null, default false |
-| `category_id` | integer      |    not null |
-| `payment_policy` | string      |    not null |
-| `shipping_policy` | string      |    not null |
-| `item_location` | string      |    not null |
-| `allow_returns` | boolean      |    not null, default true |
-| `days_to_return` | integer      |    not null, default 14 |
 
 
 Images
@@ -42,7 +43,7 @@ Images
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
-| `item_id`      | integer      |   not null, foreign key, indexed |
+| `product_id`      | integer      |   not null, foreign key, indexed |
 | `image_url` | string      |    not null |
 
 
@@ -62,11 +63,11 @@ Feedback
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, indexed |
-| `user_id`      | integer      |   not null, foreign key, indexed |
+| `author_id`      | integer      |   not null, foreign key, indexed |
 | `item_id`      | integer      |   not null, foreign key, indexed |
 | `buyer` | boolean      |    not null |
 | `rating` | integer      |    not null |
-| `comment` | string      |     | |
+| `comment` | string      |    not null |
 
 Completed Sales
 
@@ -75,7 +76,6 @@ Completed Sales
 | `id`      | integer | not null, primary key, indexed |
 | `item_id`      | integer      |   not null, foreign key, indexed |
 | `buyer_id` | integer      |    not null, foreign key, indexed |
-| `seller_id` | integer      |    not null, foreign key, indexed |
 
 
 Watched Items
