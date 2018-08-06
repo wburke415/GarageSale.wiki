@@ -1,4 +1,4 @@
-Welcome to the eBayClone wiki!
+Welcome to the GarageSale wiki!
 
 + [MVP](mvp)
 + [Schema](schema)
