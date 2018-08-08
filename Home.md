@@ -1,6 +1,6 @@
 Welcome to the GarageSale wiki!
 
-[GarageSale Live](thegaragesale.herokuapp.com)
+[GarageSale Live](https://thegaragesale.herokuapp.com/#/)
 
 # GarageSale Design Documents
 
