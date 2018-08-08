@@ -1,5 +1,9 @@
 Welcome to the GarageSale wiki!
 
+[GarageSale Live](thegaragesale.herokuapp.com)
+
+# GarageSale Design Documents
+
 + [MVP](mvp)
 + [Schema](schema)
 + [Frontend Routes & Components](frontend-routes)
