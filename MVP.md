@@ -10,7 +10,7 @@
 ### Logged in users can edit existing products
 ### Users can search for products
 
-## 5. Homepage and Profile (04/11/2018, 2 days)
+## 5. Homepage and Profile (08/11/2018, 2 days)
 ### Site has a home page that links them to various products
 ### Users have a public profile of their own products where they can edit account settings
 
