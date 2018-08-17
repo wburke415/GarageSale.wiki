@@ -7,7 +7,6 @@
 
 ## 3. Products (08/08/2018, 4 days)
 ### Logged in users can list or purchase or bid on products
-### Logged in users can edit existing products
 ### Users can search for products
 
 ## 5. Homepage and Profile (08/11/2018, 2 days)
